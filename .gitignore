@@ -1,2 +1,4 @@
 /.venv
-/code/datasets
+/code/datasets/all_pics
+/code/datasets/Cat
+/code/datasets/Dog
